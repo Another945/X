@@ -1,0 +1,1111 @@
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\init_game\init_game.gml
+Converted description /// @description init_game();
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_physics\player_physics.gml
+Converted description /// @description player_physics()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_x_shooting\player_x_shooting.gml
+Converted description /// @description player_x_shooting()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_can_jump\player_can_jump.gml
+Converted description /// @description player_can_jump()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_can_wall_jump\player_can_wall_jump.gml
+Converted description /// @description player_can_wall_jump()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_can_climb\player_can_climb.gml
+Converted description /// @description player_can_climb()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_dash_trail\player_dash_trail.gml
+Converted description /// @description player_dash_trail()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_get_hit\player_get_hit.gml
+Converted description /// @description player_get_hit(damage, hurtType)/// @param damage
+/// @param  hurtType
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_sprites_x\player_sprites_x.gml
+Converted description /// @description player_sprites_x()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_sprites_zero\player_sprites_zero.gml
+Converted description /// @description player_sprites_zero()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\sprite_animations_x\sprite_animations_x.gml
+Converted description /// @description sprite_animations_x()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\sprite_animations_zero\sprite_animations_zero.gml
+Converted description /// @description sprite_animations_zero()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\sprite_set_x\sprite_set_x.gml
+Converted description /// @description sprite_set_x()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_teleport_down\player_teleport_down.gml
+Converted description /// @description player_teleport_down()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_state_hurt\player_state_hurt.gml
+Converted description /// @description player_state_hit()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_state_normal\player_state_normal.gml
+Converted description /// @description player_state_normal()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_state_dash\player_state_dash.gml
+Converted description /// @description player_state_dash()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_state_wall\player_state_wall.gml
+Converted description /// @description player_state_wall()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_state_climb\player_state_climb.gml
+Converted description /// @description player_state_climb()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_state_zero_giga\player_state_zero_giga.gml
+Converted description /// @description player_state_zero_giga()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_zero_saber_stand\player_zero_saber_stand.gml
+Converted description /// @description player_zero_saber_stand()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_zero_saber_crouch\player_zero_saber_crouch.gml
+Converted description /// @description player_zero_saber_crouch()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_zero_saber_jump\player_zero_saber_jump.gml
+Converted description /// @description player_zero_saber_jump()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_zero_saber_wall\player_zero_saber_wall.gml
+Converted description /// @description player_zero_saber_wall()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_zero_saber_climb\player_zero_saber_climb.gml
+Converted description /// @description player_zero_saber_climb()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\draw_player\draw_player.gml
+Converted description /// @description draw_player(alpha, use_shader)/// @param alpha
+/// @param  use_shader
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\draw_player_x\draw_player_x.gml
+Converted description /// @description draw_player_x(alpha, use_shader)/// @param alpha
+/// @param  use_shader
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\draw_player_zero\draw_player_zero.gml
+Converted description /// @description draw_player_x(alpha, use_shader)/// @param alpha
+/// @param  use_shader
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\draw_player_x_armors\draw_player_x_armors.gml
+Converted description /// @description draw_player_x_armors()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_x_shoot_weapon\player_x_shoot_weapon.gml
+Converted description /// @description player_x_shoot_weapon()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\player_x_shoot_weapon_charged\player_x_shoot_weapon_charged.gml
+Converted description /// @description player_x_shoot_weapon_charged(weapon)/// @param weapon
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\key_get_string\key_get_string.gml
+Converted description /// @description key_get_string(key)/// @param key
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\option_refresh_keys\option_refresh_keys.gml
+Converted description /// @description option_refresh_keys()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\option_get_key\option_get_key.gml
+Converted description /// @description option_refresh_keys(num)/// @param num
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\option_switch_keys\option_switch_keys.gml
+Converted description /// @description option_switch_keys()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\play_sound\play_sound.gml
+Converted description /// @description play_sound(sfx,volume,loop?)/// @param sfx
+/// @param volume
+/// @param loop?
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\play_music\play_music.gml
+Converted description /// @description play_music(bgm,volume,loop?)/// @param bgm
+/// @param volume
+/// @param loop?
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\init_music\init_music.gml
+Converted description /// @description init_music()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\dialogue_get_name\dialogue_get_name.gml
+Converted description /// @description dialogue_get_name(set, id)/// @param set
+/// @param  id
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\dialogue_get_text\dialogue_get_text.gml
+Converted description /// @description dialogue_get_text(set, id)/// @param set
+/// @param  id
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\dialogue_data_lightcapsules\dialogue_data_lightcapsules.gml
+Converted description /// @description dialogue_data_lightcapsules()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\dialogue_data_boss_template\dialogue_data_boss_template.gml
+Converted description /// @description dialogue_data_boss_template()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\npc_physics\npc_physics.gml
+Converted description /// @description npc_physics()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\npc_face_player\npc_face_player.gml
+Converted description /// @description npc_face_player()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\npc_default_damage\npc_default_damage.gml
+Converted description /// @description npc_default_damage()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\boss_default_iFrames\boss_default_iFrames.gml
+Converted description /// @description boss_default_iFrames()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_add_x\palette_add_x.gml
+Converted description /// @description palette_add_x(palette_sprite)/// @param palette_sprite
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_add_x_charge\palette_add_x_charge.gml
+Converted description /// @description palette_add_x_charge()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_add_x_template\palette_add_x_template.gml
+Converted description /// @description palette_add_x_template(palette_sprite)/// @param palette_sprite
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_add_zero\palette_add_zero.gml
+Converted description /// @description palette_add_zero()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_add_zsaber\palette_add_zsaber.gml
+Converted description /// @description palette_add_zsaber()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_set_x\palette_set_x.gml
+Converted description /// @description palette_set_x(palette_index)/// @param palette_index
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_set_x_template\palette_set_x_template.gml
+Converted description /// @description palette_set_x_template(palette_index)/// @param palette_index
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_set_x_charge\palette_set_x_charge.gml
+Converted description /// @description palette_set_x_charge(palette_index)/// @param palette_index
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_set_zero\palette_set_zero.gml
+Converted description /// @description palette_set_zero(palette_index)/// @param palette_index
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\palette_set_zsaber\palette_set_zsaber.gml
+Converted description /// @description palette_set_zsaber(palette_index)/// @param palette_index
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\data_save\data_save.gml
+Converted description /// @description data_save(file_num)/// @param file_num
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\data_load\data_load.gml
+Converted description /// @description data_load(file_num)/// @param file_num
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\data_exists\data_exists.gml
+Converted description /// @description data_exists(file_num);/// @param file_num
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\data_menu_load\data_menu_load.gml
+Converted description /// @description data_menu_load(file_num)/// @param file_num
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\data_save_settings\data_save_settings.gml
+Converted description /// @description data_save_settings()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\data_load_settings\data_load_settings.gml
+Converted description /// @description data_load_settings()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\draw_set_text\draw_set_text.gml
+Converted description /// @description draw_set_text(font, alpha, colour, halign, valign);/// @param font
+/// @param  alpha
+/// @param  colour
+/// @param  halign
+/// @param  valign
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\inside_view\inside_view.gml
+Converted builtin - line 5: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 5: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 25: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 25: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 6: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 6: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 26: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 26: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 5: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 25: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 6: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 26: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description inside_view()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\fade_to_room\fade_to_room.gml
+Converted description /// @description fade_to_room(myroom)/// @param myroom
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\fade_to_position\fade_to_position.gml
+Converted description /// @description fade_to_position(x, y)/// @param x
+/// @param  y
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\inside_section\inside_section.gml
+Converted description /// @description inside_section()
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\scripts\lock_player\lock_player.gml
+Converted description /// @description lock_player(lock[true]/unlock[false])/// @param lock[true]/unlock[false]
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\Create_0.gml
+Converted description /// @description The global control.
+String not found: ConversionLog_ConvertedString 27 'Z' "Z"
+String not found: ConversionLog_ConvertedString 28 'X' "X"
+String not found: ConversionLog_ConvertedString 29 'V' "V"
+String not found: ConversionLog_ConvertedString 31 'C' "C"
+String not found: ConversionLog_ConvertedString 32 'A' "A"
+String not found: ConversionLog_ConvertedString 33 'S' "S"
+String not found: ConversionLog_ConvertedString 34 'D' "D"
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\Alarm_1.gml
+Converted description /// @description Load settings
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\Alarm_0.gml
+Converted description /// @description Change the window
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\Step_1.gml
+Converted builtin - line 44: view_wview[0] = global.screen_width -> __view_set( e__VW.WView, 0, global.screen_width )
+Converted builtin - line 45: view_hview[0] = global.screen_height -> __view_set( e__VW.HView, 0, global.screen_height )
+Converted description /// @description Keys
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\Step_0.gml
+Converted description /// @description Controllers
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\Other_11.gml
+Converted description /// @description Initiate game / reset data
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\Other_10.gml
+Converted description /// @description Change screen size
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\KeyPress_82.gml
+Converted description /// @description Restart the game
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\KeyPress_80.gml
+Converted description /// @description DEBUG - Unlock everything
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\KeyPress_48.gml
+Converted description /// @description Change the game speed
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_global\KeyPress_27.gml
+Converted description /// @description End the game
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_stage_control\Create_0.gml
+Converted description /// @description Stage Control object.
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_stage_control\Alarm_0.gml
+Converted description /// @description Play the stage music
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_collision_ladder\Create_0.gml
+Converted description /// @description Create a semisolid on to of the ladder
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player\Create_0.gml
+Converted description /// @description Player Parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player\Alarm_0.gml
+Converted builtin - line 3: view_xview[0] = prt_player.x - (view_wview[0]/2) -> __view_set( e__VW.XView, 0, prt_player.x - (view_wview[0]/2) )
+Converted builtin - line 4: view_yview[0] = prt_player.y - (view_hview[0]/2) -> __view_set( e__VW.YView, 0, prt_player.y - (view_hview[0]/2) )
+Converted description /// @description Camera and allow death
+Converted builtin - line 3: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 4: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player\Step_1.gml
+Converted description /// @description Set sprites for X
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player\Step_0.gml
+Converted builtin - line 32: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 32: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 162: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 32: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 32: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 162: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player\Other_4.gml
+Converted description /// @description Change the player, create the camera, hud and stuff
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player\Draw_0.gml
+Converted description /// @description Draw the player
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_x\Create_0.gml
+Converted description /// @description Megaman X
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_zero\Create_0.gml
+Converted description /// @description Zero
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_camera\Create_0.gml
+Converted builtin - line 3: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted description /// @description This object controls the camera
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_camera\Alarm_0.gml
+Converted builtin - line 5: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 6: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 13: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_xview[0] = prt_player.x - (view_wview[0]/2) -> __view_set( e__VW.XView, 0, prt_player.x - (view_wview[0]/2) )
+Converted builtin - line 10: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 11: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 14: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 9: view_yview[0] = prt_player.y - (view_hview[0]/2) -> __view_set( e__VW.YView, 0, prt_player.y - (view_hview[0]/2) )
+Converted builtin - line 6: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 11: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Initiate position
+Converted builtin - line 5: view_xview[0] = max(__view_get( e__VW.XView, 0 ), camera_setX[0]) -> __view_set( e__VW.XView, 0, max(__view_get( e__VW.XView, 0 ), camera_setX[0]) )
+Converted builtin - line 6: view_xview[0] = min(__view_get( e__VW.XView, 0 ), camera_setX[1]-__view_get( e__VW.WView, 0 )) -> __view_set( e__VW.XView, 0, min(__view_get( e__VW.XView, 0 ), camera_setX[1]-__view_get( e__VW.WView, 0 )) )
+Converted builtin - line 10: view_yview[0] = max(__view_get( e__VW.YView, 0 ), camera_setY[0]) -> __view_set( e__VW.YView, 0, max(__view_get( e__VW.YView, 0 ), camera_setY[0]) )
+Converted builtin - line 11: view_yview[0] = min(__view_get( e__VW.YView, 0 ), camera_setY[1]-__view_get( e__VW.HView, 0 )) -> __view_set( e__VW.YView, 0, min(__view_get( e__VW.YView, 0 ), camera_setY[1]-__view_get( e__VW.HView, 0 )) )
+Converted builtin - line 4: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 9: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_camera\Step_0.gml
+Converted builtin - line 57: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 50: view_xview[0] = round(xview) -> __view_set( e__VW.XView, 0, round(xview) )
+Converted builtin - line 58: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 51: view_yview[0] = round(yview) -> __view_set( e__VW.YView, 0, round(yview) )
+Converted builtin - line 13: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 14: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 16: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 19: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 36: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 37: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 44: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 45: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 46: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Move the camera
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dash_trail\Create_0.gml
+Converted description /// @description The after images that appear when dashing
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dash_trail\Step_2.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dash_trail\Other_10.gml
+Converted description /// @description Update position
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dash_trail\Draw_0.gml
+Converted description /// @description Draw the silouettes
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player_projectile\Create_0.gml
+Converted description /// @description Player Projectile parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player_projectile\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_player_projectile\Other_10.gml
+Converted description /// @description When destroyed
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_effect_buster\Create_0.gml
+Converted description /// @description The buster shot effect
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_effect_buster_half_charged\Create_0.gml
+Converted description /// @description The buster shot (half charged) effect/// @param half charged
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_effect_buster_charged\Create_0.gml
+Converted description /// @description The buster shot effect
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_buster\Create_0.gml
+Converted description /// @description Buster Shot
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_buster\Step_0.gml
+Converted description /// @description Buster Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_buster_half_charged\Create_0.gml
+Converted description /// @description Buster Shot (Half Charged)/// @param Half Charged
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_buster_half_charged\Step_0.gml
+Converted description /// @description Buster Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_buster_charged\Create_0.gml
+Converted description /// @description Buster Shot (Charged)/// @param Charged
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_buster_charged\Step_0.gml
+Converted description /// @description Buster Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_buster_charged\Other_7.gml
+Converted description /// @description Loop to a certain index
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_effect_weapon_reflect\Step_0.gml
+Converted description /// @description Animation
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_saber_mask\Step_2.gml
+Converted description /// @description Saber control
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_saber_mask\Draw_0.gml
+Converted description /// @description Draw saber
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_effect_saber_contact\Step_0.gml
+Converted description /// @description Animate
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_test1\Create_0.gml
+Converted description /// @description Test 1
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_test1\Step_0.gml
+Converted description /// @description Test 1 Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_test1_giga\Create_0.gml
+Converted description /// @description Test 1 Giga/Charged
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_test1_giga\Step_0.gml
+Converted description /// @description Test 1 Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_test2\Create_0.gml
+Converted description /// @description Test 2
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_test2\Step_0.gml
+Converted description /// @description Test 1 Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_die\Alarm_0.gml
+Converted description /// @description Restart the level
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_die\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_die\Draw_0.gml
+Converted description /// @description Draw
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_death_orb\Step_0.gml
+Converted description /// @description Destroy if outside the view
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_hud\Create_0.gml
+Converted description /// @description Heads-up Display
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_hud\Step_0.gml
+Converted description /// @description Increasing health
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_hud\Draw_0.gml
+Converted builtin - line 3: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 4: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Draw Heads-Up-Display
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_debug_hud\Draw_0.gml
+Converted builtin - line 4: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 5: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted description /// @description Draw Debug info
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_parallax\Step_0.gml
+Converted builtin - line 3: background_x[0] = round(view_xview[0] * .8) -> __background_set( e__BG.X, 0, round(view_xview[0] * .8) )
+Converted builtin - line 4: background_y[0] = round(view_yview[0] * .8) -> __background_set( e__BG.Y, 0, round(view_yview[0] * .8) )
+Converted description /// @description Background parallax
+Converted builtin - line 3: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_teleport_out\Create_0.gml
+Converted description /// @description The player teleporting out and fading to a room
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_teleport_out\Alarm_0.gml
+Converted description /// @description Fade to room
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_teleport_out\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_player_teleport_out\Draw_0.gml
+Converted description /// @description Draw
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Create_0.gml
+Converted description /// @description Enemy Parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Alarm_11.gml
+Converted description /// @description Refresh xscale/yscale_start
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Alarm_10.gml
+Converted description /// @description Saber lag unfreeze
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Collision_f9b96808-6140-4e7b-b971-e4ca33eb8f27.gml
+Converted description /// @description Saber
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Collision_d465f9fd-80f0-42b4-88a8-f3f2c4912a83.gml
+Converted description /// @description Hit with a player's projectile
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Collision_1da4ef50-4358-435a-aea1-02d3d0f29ee0.gml
+Converted description /// @description Hurt the player
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Other_10.gml
+Converted description /// @description Do something when dying.
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_enemy\Draw_0.gml
+Converted description /// @description Draw the enemy
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_harmful_projectile\Create_0.gml
+Converted description /// @description Harmful Projectile parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_harmful_projectile\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_harmful_projectile\Collision_4da22076-f8c6-4107-9ab8-e8becc189d8c.gml
+Converted description /// @description Hurt the player
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_harmful_projectile\Other_10.gml
+Converted description /// @description When destroyed
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_enemy_2\Create_0.gml
+Converted description /// @description Test enemy 2
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_enemy_2\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_enemy_3\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_enemy_4\Create_0.gml
+Converted description /// @description Test enemy 4
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_enemy_4\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_projectile_1\Create_0.gml
+Converted description /// @description Test Projectile 1
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_projectile_1\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_projectile_2\Create_0.gml
+Converted description /// @description Test Projectile 2
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_projectile_2\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Create_0.gml
+ERROR: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Create_0.gml - 2: Got '=' (=) expected 'id'
+Too many errors - GML not processed : C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Create_0.gml
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Step_0.gml
+ERROR: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Step_0.gml - 18: Got '=' (=) expected 'id'
+ERROR: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Step_0.gml - 19: unexpected syntax error
+ERROR: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Step_0.gml - 24: unexpected syntax error
+Too many errors - GML not processed : C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Step_0.gml
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Other_12.gml
+Converted builtin - line 7: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 7: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted description /// @description Lock the player
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Other_11.gml
+Converted description /// @description Start the battle
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Other_10.gml
+Converted description /// @description Start the boss
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Draw_0.gml
+ERROR: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Draw_0.gml - 3: Got '||' (oror) expected '('
+ERROR: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Draw_0.gml - 3: unknown function atribute instance_exists
+Too many errors - GML not processed : C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_control\Draw_0.gml
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Create_0.gml
+Converted description /// @description Boss parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Alarm_11.gml
+Converted description /// @description If a Maverick boss, check if it has been defeated.
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Alarm_10.gml
+Converted description /// @description Saber lag stop
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Alarm_9.gml
+Converted description /// @description Allow to be hit
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Step_0.gml
+Converted description /// @description Default logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Collision_b547538a-1a19-47f0-8969-8d4b905099d6.gml
+Converted description /// @description Saber
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Collision_8931bcac-b4af-44fb-8274-1ea7a17990eb.gml
+Converted description /// @description Hit with a player's projectile
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Collision_87d51541-f392-489a-871f-95bfa2ea1b4e.gml
+Converted description /// @description Hurt the player
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss\Draw_0.gml
+Converted description /// @description Draw the boss
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_template_boss\Create_0.gml
+Converted description /// @description Template Boss
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_template_boss\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_template_boss_projectile\Create_0.gml
+Converted description /// @description Template Boss Projectile
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_template_boss_projectile\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_explosion_fade\Step_0.gml
+Converted description /// @description Fade logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_explosion_fade\Draw_0.gml
+Converted builtin - line 6: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 6: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 6: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 6: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 6: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 6: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Draw a white rectagle
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_clear\Create_0.gml
+Converted description /// @description After the boss has been destroyed.
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_clear\Alarm_3.gml
+Converted description /// @description Leave
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_clear\Alarm_2.gml
+Converted description /// @description Victory
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_clear\Alarm_1.gml
+Converted description /// @description Play victory theme
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_clear\Alarm_0.gml
+Converted description /// @description Unlock weapon and clear boss
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_item\Create_0.gml
+Converted description /// @description The Item Parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_item\Step_0.gml
+Converted description /// @description Default logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_life\Create_0.gml
+Converted description /// @description Life
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_life\Collision_0b039315-77f4-453c-80a0-28092168a4b3.gml
+Converted description /// @description Get an extra life
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_health_energy\Create_0.gml
+Converted description /// @description Health Energy
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_health_energy\Collision_1cb77ad4-d3dd-4bbd-970e-63e0b8b94fe0.gml
+Converted description /// @description Increase health
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_health_energy_small\Create_0.gml
+Converted description /// @description Health Energy
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_health_energy_small\Collision_74fc870f-f011-4334-ba44-6642f828f189.gml
+Converted description /// @description Increase health
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapon_energy_small\Create_0.gml
+Converted description /// @description Weapon Energy Small
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapon_energy_small\Collision_78dff968-5d0d-4bf8-baa3-56310b12f366.gml
+Converted description /// @description Increase health
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapon_energy\Create_0.gml
+Converted description /// @description Weapon Energy
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapon_energy\Collision_0de4832e-db9e-4200-b504-dfdc2b530ae3.gml
+Converted description /// @description Increase health
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_heart_tank\Create_0.gml
+Converted description /// @description Life
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_heart_tank\Alarm_0.gml
+Converted description /// @description Destroy if collected
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_heart_tank\Collision_4d40b4e7-eaf7-433c-b4a6-01a0da7bb3a6.gml
+Converted description /// @description Raise the player's maximum health
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_sub_tank\Create_0.gml
+Converted description /// @description Sub Tank
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_sub_tank\Alarm_0.gml
+Converted description /// @description Destroy if collected
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_sub_tank\Step_2.gml
+Converted description /// @description Animation Short loop
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_sub_tank\Step_0.gml
+Converted description /// @description Animation logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_sub_tank\Collision_b1a669d0-f0e3-4a62-95a6-eae25d64216c.gml
+Converted description /// @description Collect the sub tank
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapons_tank\Create_0.gml
+Converted description /// @description Weapons Tank
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapons_tank\Alarm_0.gml
+Converted description /// @description Destroy if collected
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapons_tank\Step_2.gml
+Converted description /// @description Animation Short loop
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapons_tank\Step_0.gml
+Converted description /// @description Animation logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_weapons_tank\Collision_b6bb1a22-f59b-42fc-ae94-7344dabb0a4d.gml
+Converted description /// @description Collect the sub tank
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_ex_tank\Create_0.gml
+Converted description /// @description EX Tank
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_ex_tank\Alarm_0.gml
+Converted description /// @description Destroy if collected
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_item_ex_tank\Collision_a04e2d3e-b0af-4616-a3ef-0c488072bd8c.gml
+Converted description /// @description Collect the sub tank
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss_door\Create_0.gml
+Converted description /// @description Boss door parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss_door\Alarm_0.gml
+Converted description /// @description Create Collision
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_boss_door\Step_0.gml
+Converted builtin - line 62: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 66: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 88: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 89: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 98: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 102: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 122: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 123: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 125: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 126: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 144: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 145: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 72: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 76: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 90: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 91: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 106: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 107: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 109: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 110: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 114: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 118: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 146: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 147: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 66: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 88: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 89: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 102: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 125: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 126: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 145: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 76: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 90: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 91: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 109: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 110: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 118: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 147: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Logic
+Converted builtin - line 98: view_xview[0] = min(__view_get( e__VW.XView, 0 )+(scrollSpeed_Cam * (timesSpeed)),camsetx[0]) -> __view_set( e__VW.XView, 0, min(__view_get( e__VW.XView, 0 )+(scrollSpeed_Cam * (timesSpeed)),camsetx[0]) )
+Converted builtin - line 102: view_xview[0] = max(__view_get( e__VW.XView, 0 )-(scrollSpeed_Cam * (timesSpeed)),camsetx[1]-__view_get( e__VW.WView, 0 )) -> __view_set( e__VW.XView, 0, max(__view_get( e__VW.XView, 0 )-(scrollSpeed_Cam * (timesSpeed)),camsetx[1]-__view_get( e__VW.WView, 0 )) )
+Converted builtin - line 123: view_xview[0] = min(__view_get( e__VW.XView, 0 )+1, camsetx[0]) -> __view_set( e__VW.XView, 0, min(__view_get( e__VW.XView, 0 )+1, camsetx[0]) )
+Converted builtin - line 126: view_xview[0] = max(__view_get( e__VW.XView, 0 )-1, camsetx[1]-__view_get( e__VW.WView, 0 )) -> __view_set( e__VW.XView, 0, max(__view_get( e__VW.XView, 0 )-1, camsetx[1]-__view_get( e__VW.WView, 0 )) )
+Converted builtin - line 107: view_yview[0] = min(__view_get( e__VW.YView, 0 )+1, camsety[0]) -> __view_set( e__VW.YView, 0, min(__view_get( e__VW.YView, 0 )+1, camsety[0]) )
+Converted builtin - line 110: view_yview[0] = max(__view_get( e__VW.YView, 0 )-1, camsety[1]-__view_get( e__VW.HView, 0 )) -> __view_set( e__VW.YView, 0, max(__view_get( e__VW.YView, 0 )-1, camsety[1]-__view_get( e__VW.HView, 0 )) )
+Converted builtin - line 114: view_yview[0] = min(__view_get( e__VW.YView, 0 )+(scrollSpeed_Cam * (timesSpeed)),camsety[0]) -> __view_set( e__VW.YView, 0, min(__view_get( e__VW.YView, 0 )+(scrollSpeed_Cam * (timesSpeed)),camsety[0]) )
+Converted builtin - line 118: view_yview[0] = max(__view_get( e__VW.YView, 0 )-(scrollSpeed_Cam * (timesSpeed)),camsety[1]-__view_get( e__VW.HView, 0 )) -> __view_set( e__VW.YView, 0, max(__view_get( e__VW.YView, 0 )-(scrollSpeed_Cam * (timesSpeed)),camsety[1]-__view_get( e__VW.HView, 0 )) )
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_moving_solid\Create_0.gml
+Converted description /// @description Moving solid parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_moving_solid\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_mobile_wall\Create_0.gml
+Converted description /// @description Mobile Wall
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_mobile_wall\Step_0.gml
+Converted description /// @description Move
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_moving_ground\Create_0.gml
+Converted description /// @description Test moving ground
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_moving_ground\Step_0.gml
+Converted description /// @description Move
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_falling_ground\Create_0.gml
+Converted description /// @description Test falling ground
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_test_falling_ground\Step_0.gml
+Converted description /// @description Move
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_lightcapsule\Alarm_1.gml
+Converted description /// @description Set text
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_lightcapsule\Alarm_0.gml
+Converted description /// @description Check and create collision
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_lightcapsule\Step_0.gml
+Converted description /// @description Main logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_lightcapsule\Draw_0.gml
+Converted description /// @description Draw Light Capsule
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_breakable_solid\Create_0.gml
+Converted description /// @description Breakable solid parent
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_breakable_solid\Alarm_11.gml
+Converted description /// @description Saber lag unfreeze
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_breakable_solid\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_breakable_solid\Collision_25a5eea1-7c19-4903-be39-202f0bfcbd90.gml
+Converted description /// @description Saber
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_breakable_solid\Collision_64e6cfb9-8f12-4045-aa8a-d82765b97cf2.gml
+Converted description /// @description Hit with a player's projectile
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_breakable_solid\Other_10.gml
+Converted description /// @description Do something when being destroy
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\prt_breakable_solid\Draw_0.gml
+Converted description /// @description Draw the solid
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_break_box_test_3\Create_0.gml
+Converted description /// @description Break Box Test 3
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_rematch_control\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_teleporter_rematch\Alarm_0.gml
+Converted description /// @description Check for boss
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_teleporter_rematch\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_teleporter_rematch_last_spawn\Create_0.gml
+Converted description /// @description Spawns the teleporter that takes you to the final boss when all rematched have been cleared.
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_teleporter_rematch_last_spawn\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_trigger_camera_changer\Collision_e21911b2-6483-4331-a00f-fd140ff22b28.gml
+Converted description /// @description Change the camera properties
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_trigger_stage_end\Collision_eb0802e9-5ef9-400b-9a92-39ffb34f67c2.gml
+Converted description /// @description End the stage
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_trigger_checkpoint\Collision_ed7aec9d-e934-4da8-8f09-f409df8aad11.gml
+Converted description /// @description Trigger checkpoint
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_debug_menu\Create_0.gml
+Converted description /// @description Debug Mode Menu
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_debug_menu\Step_0.gml
+Converted builtin - line 7: view_yview[0] -= 16 -> __view_set( e__VW.YView, 0, __view_get( e__VW.YView, 0 ) - (16) )
+Converted builtin - line 12: view_yview[0] += 16 -> __view_set( e__VW.YView, 0, __view_get( e__VW.YView, 0 ) + (16) )
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_debug_menu\Draw_0.gml
+Converted builtin - line 5: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted description /// @description Draw
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_title_screen\Create_0.gml
+Converted description /// @description Title Screen
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_title_screen\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_title_screen\Draw_0.gml
+Converted description /// @description Draw
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_option_menu\Create_0.gml
+Converted description /// @description Options Menu
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_option_menu\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_option_menu\Draw_0.gml
+Converted description /// @description Draw
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_key_config\Create_0.gml
+Converted description /// @description Key Config
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_key_config\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_key_config\Draw_0.gml
+Converted description /// @description Draw
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_character_select\Create_0.gml
+Converted description /// @description Player Select
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_character_select\Step_0.gml
+Converted description /// @description Select player
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_character_select\Draw_0.gml
+Converted description /// @description Draw the players
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_pause_menu\Create_0.gml
+Converted description /// @description Pause menu
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_pause_menu\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_pause_menu\Draw_0.gml
+Converted builtin - line 5: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 102: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 6: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 102: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted description /// @description Draw pause menu
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_stage_select\Create_0.gml
+Converted description /// @description Stage Select
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_stage_select\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_stage_select\Draw_0.gml
+Converted description /// @description Draw stage select
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_capcom_logo\Create_0.gml
+Converted description /// @description Capcom logo
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_capcom_logo\Alarm_0.gml
+Converted description /// @description Go to the next room
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_capcom_logo\Step_0.gml
+Converted description /// @description Manage key presses
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_capcom_logo\Draw_0.gml
+Converted description /// @description Draw logo and disclaimer
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_get\Create_0.gml
+Converted description /// @description Weapon get
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_get\Alarm_0.gml
+Converted description /// @description Allow the player to proceed
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_weapon_get\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_intro\Create_0.gml
+Converted description /// @description The boss intro
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_intro\Alarm_0.gml
+Converted description /// @description Go to the stage
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_boss_intro\Draw_0.gml
+Converted description /// @description Draw the boss and it's name
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_data_select\Create_0.gml
+Converted description /// @description Save data select
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_data_select\Step_0.gml
+Converted description /// @description Data logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_data_select\Draw_0.gml
+Converted description /// @description Draw the files
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_save_game\Create_0.gml
+Converted description /// @description Save game?
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_save_game\Alarm_0.gml
+Converted description /// @description Set menu options
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_save_game\Step_0.gml
+Converted description /// @description Logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_save_game\Draw_0.gml
+Converted description /// @description Save game
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_fade_in\Step_0.gml
+Converted description /// @description Fade in
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_fade_in\Draw_0.gml
+Converted builtin - line 4: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 4: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 4: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_fade_out\Step_0.gml
+Converted description /// @description Fade in
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_fade_out\Draw_0.gml
+Converted builtin - line 4: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 4: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 4: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dialogue\Create_0.gml
+Converted description /// @description Dialouge Box
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dialogue\Alarm_0.gml
+Converted description /// @description Update text amount
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dialogue\Step_0.gml
+Converted description /// @description Text Box logic
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_dialogue\Draw_0.gml
+Converted builtin - line 3: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 8: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 8: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 8: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 8: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 8: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted description /// @description Draw the dialogue
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_warning\Alarm_0.gml
+Converted description /// @description Play sound and repeat
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_warning\Step_0.gml
+Converted builtin - line 30: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 31: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 30: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted description /// @description Animation and placement
+
+Converting GML script: C:\Users\Alive\AppData\Local\GameMakerStudio2\GMS2TEMP\ProjectTool\MegamanX32engine_v1_2_1593372948_gmz\mvc\objects\obj_warning\Draw_0.gml
+Converted description /// @description Draw warning sprite
+
+Missing audiogroup for sound: 'blank' - setting to default audio group
+Missing audiogroup for sound: 'sfx_menu_move_1' - setting to default audio group
+Missing audiogroup for sound: 'sfx_menu_move_2' - setting to default audio group
+Missing audiogroup for sound: 'sfx_menu_select_1' - setting to default audio group
+Missing audiogroup for sound: 'sfx_menu_select_2' - setting to default audio group
+Missing audiogroup for sound: 'sfx_menu_select_3' - setting to default audio group
+Missing audiogroup for sound: 'sfx_ready_mmx4' - setting to default audio group
+Missing audiogroup for sound: 'sfx_ready_mmx5' - setting to default audio group
+Missing audiogroup for sound: 'sfx_ready_mmx6' - setting to default audio group
+Missing audiogroup for sound: 'sfx_warning' - setting to default audio group
+Missing audiogroup for sound: 'sfx_door_open' - setting to default audio group
+Missing audiogroup for sound: 'sfx_door_close' - setting to default audio group
+Missing audiogroup for sound: 'sfx_enemy_hit' - setting to default audio group
+Missing audiogroup for sound: 'sfx_enemy_slashed' - setting to default audio group
+Missing audiogroup for sound: 'sfx_boss_destroyed' - setting to default audio group
+Missing audiogroup for sound: 'sfx_explosion_1' - setting to default audio group
+Missing audiogroup for sound: 'sfx_explosion_2' - setting to default audio group
+Missing audiogroup for sound: 'sfx_explosion_3' - setting to default audio group
+Missing audiogroup for sound: 'sfx_reflect' - setting to default audio group
+Missing audiogroup for sound: 'sfx_victory' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_jump_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_land_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_dash_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_wall_jump_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_shoot_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_shoot2_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_shoot3_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_charge_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_dash_skid' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_wall' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_teleport_in_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_teleport_out_x' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_jump_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_land_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_dash_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_wall_jump_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_saber_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_dash_skid_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_wall_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_teleport_in_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_teleport_out_zero' - setting to default audio group
+Missing audiogroup for sound: 'sfx_healthbar_fill' - setting to default audio group
+Missing audiogroup for sound: 'sfx_player_die' - setting to default audio group
+Missing audiogroup for sound: 'bgm_shining_firefly' - setting to default audio group
+Missing audiogroup for sound: 'bgm_dr_light' - setting to default audio group
+Missing audiogroup for sound: 'bgm_boss' - setting to default audio group
+Missing audiogroup for sound: 'bgm_stage_clear_x' - setting to default audio group
+Missing audiogroup for sound: 'bgm_stage_clear_zero' - setting to default audio group
+Missing audiogroup for sound: 'bgm_weapon_get' - setting to default audio group
+Missing audiogroup for sound: 'bgm_stage_select_1' - setting to default audio group
+Missing audiogroup for sound: 'bgm_stage_select_2' - setting to default audio group
+Missing audiogroup for sound: 'bgm_stage_start' - setting to default audio group
+Game speed set to 60
+Added compatibility script 'action\action_kill_object.gml'
+Added compatibility script 'background\__background_set.gml'
+Added compatibility script 'background\__background_set_internal.gml'
+Added compatibility script 'd3d\d3d_set_fog.gml'
+Added compatibility script 'draw\draw_set_blend_mode.gml'
+Added compatibility script 'instance\instance_create.gml'
+Added compatibility script 'object\object_get_depth.gml'
+Added compatibility script 'view\__view_get.gml'
+Added compatibility script 'view\__view_set.gml'
+Added compatibility script 'view\__view_set_internal.gml'
+Added compatibility script 'action\__init_action.gml'
+Added compatibility script 'background\__init_background.gml'
+Added compatibility script 'd3d\__init_d3d.gml'
+Added compatibility script 'view\__init_view.gml'
+Added compatibility script '__init_global.gml'
+Added compatibility script 'background\__background_get_element.gml'
+Added compatibility script 'background\__background_get_internal.gml'
+Added compatibility script 'background\__background_set_element.gml'
+Added compatibility script '__global_object_depths.gml'
